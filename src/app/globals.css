@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* ─── Colors ─── */
+  --color-brown: #6B4F3A;
+  --color-brown-light: #8A7968;
+  --color-dark: #2C2C2C;
+  --color-cream: #F5F0EB;
+  --color-cream-dark: #EDE7E0;
+  --color-green: #5A7247;
+  --color-green-dark: #4A6038;
+  --color-white: #FFFFFF;
+  --color-rule: #D4CFC9;
+  --color-map-tan: #D8CEBC;
+  --color-progress: #6B8F4A;
+
+  /* ─── Typography ─── */
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+
+  /* ─── Spacing ─── */
+  --section-pad: clamp(60px, 8vw, 120px);
+  --container: min(1240px, 90vw);
+  --radius-card: 14px;
+  --radius-btn: 8px;
+  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.08);
+  --shadow-elevated: 0 8px 40px rgba(0, 0, 0, 0.12);
+}
+
+::selection {
+  background: rgba(107, 79, 58, 0.2);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-dark);
+  background: var(--color-cream);
+}
+
+/* ─── Animations ─── */
+@keyframes floatDashboard {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-float {
+  animation: floatDashboard 6s ease-in-out infinite;
+}
